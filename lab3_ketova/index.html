@@ -1,0 +1,394 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <title>Расписание танцевальной студии</title>
+    <style>
+        /* Навигация */
+        nav ul {
+            list-style: none;
+            padding: 0;
+        }
+        nav ul li {
+            display: inline;
+            margin-right: 15px;
+        }
+        nav ul li a {
+            text-decoration: none;
+            color: #8B008B;
+            font-weight: bold;
+        }
+
+        /* Основная таблица */
+        table.main-schedule {
+            border-collapse: collapse;
+            margin: auto;
+            width: 85%;
+        }
+        table.main-schedule th, table.main-schedule td {
+            border: 1px solid #8B008B;
+            padding: 10px 14px;
+        }
+        table.main-schedule th {
+            text-align: center;
+            background-color: #F0E6FF;
+        }
+        table.main-schedule td {
+            text-align: left;
+        }
+        table.main-schedule td.number {
+            text-align: right;
+        }
+        table.main-schedule caption {
+            font-size: 1.3em;
+            margin-bottom: 12px;
+            font-weight: bold;
+            color: #8B008B;
+        }
+        .stripe-a {
+            background-color: #FFF0FF;
+        }
+        .stripe-b {
+            background-color: #FFFFFF;
+        }
+        table.main-schedule tfoot td {
+            text-align: center;
+            font-weight: bold;
+            background-color: #E6D0FF;
+        }
+
+        /* Кастомные маркеры */
+        ul.diamond-list {
+            list-style-type: square;
+        }
+        ol.big-roman {
+            list-style-type: upper-roman;
+        }
+        ul.star-list {
+            /* При отсутствии файла star.png браузер покажет стандартный маркер disc */
+            list-style-image: url('star.png');
+        }
+
+        /* Исправленная таблица */
+        table.fixed {
+            border-collapse: collapse;
+            margin: 10px auto;
+        }
+        table.fixed td, table.fixed th {
+            border: 1px solid #999;
+            padding: 6px 12px;
+        }
+        table.fixed .c {
+            text-align: center;
+        }
+        table.fixed .r {
+            text-align: right;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Танцевальная студия «Па-де-де»</h1>
+    <nav>
+        <ul>
+            <li><a href="#timetable">Расписание</a></li>
+            <li><a href="#groups">Направления</a></li>
+            <li><a href="#contest">Конкурс</a></li>
+            <li><a href="#questions">FAQ</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <!-- Расписание -->
+    <section id="timetable">
+        <h2>Расписание занятий</h2>
+        <table class="main-schedule">
+            <caption>Расписание танцевальной студии «Па-де-де» — осенний сезон 2025</caption>
+            <thead>
+                <tr>
+                    <th>День</th>
+                    <th>Время</th>
+                    <th colspan="3">Информация о занятии</th>
+                    <th>Часов</th>
+                </tr>
+                <tr>
+                    <th></th>
+                    <th></th>
+                    <th>Направление</th>
+                    <th>Педагог</th>
+                    <th>Зал</th>
+                    <th></th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr class="stripe-a">
+                    <td rowspan="2">Вторник</td>
+                    <td class="number">16:00–17:30</td>
+                    <td>Классический танец</td>
+                    <td>Белова Н.В.</td>
+                    <td>Зал «А»</td>
+                    <td class="number">1,5</td>
+                </tr>
+                <tr class="stripe-a">
+                    <td class="number">18:00–19:30</td>
+                    <td>Современная хореография</td>
+                    <td>Григорьева Л.А.</td>
+                    <td>Зал «Б»</td>
+                    <td class="number">1,5</td>
+                </tr>
+                <tr class="stripe-b">
+                    <td rowspan="2">Четверг</td>
+                    <td class="number">16:00–17:30</td>
+                    <td>Народный танец</td>
+                    <td>Орлова Т.П.</td>
+                    <td>Зал «А»</td>
+                    <td class="number">1,5</td>
+                </tr>
+                <tr class="stripe-b">
+                    <td class="number">18:00–19:30</td>
+                    <td>Эстрадный танец</td>
+                    <td>Григорьева Л.А.</td>
+                    <td>Зал «Б»</td>
+                    <td class="number">1,5</td>
+                </tr>
+                <tr class="stripe-a">
+                    <td>Суббота</td>
+                    <td class="number">11:00–14:00</td>
+                    <td>Репетиция номера</td>
+                    <td>Белова Н.В.</td>
+                    <td>Зал «А»</td>
+                    <td class="number">3</td>
+                </tr>
+            </tbody>
+            <tfoot>
+                <tr>
+                    <td colspan="5">Всего часов за неделю</td>
+                    <td class="number">9</td>
+                </tr>
+            </tfoot>
+        </table>
+    </section>
+
+    <!-- Направления -->
+    <section id="groups">
+        <h2>Направления студии</h2>
+        <ol>
+            <li>Классический танец
+                <ul>
+                    <li>Педагог: Белова Наталья Владимировна</li>
+                    <li>Зал: «А» (главный корпус, 3 этаж)</li>
+                    <li>Расписание: вторник 16:00–17:30, суббота 11:00–14:00</li>
+                </ul>
+            </li>
+            <li>Современная хореография
+                <ul>
+                    <li>Педагог: Григорьева Людмила Александровна</li>
+                    <li>Зал: «Б» (новый корпус, 1 этаж)</li>
+                    <li>Расписание: вторник 18:00–19:30</li>
+                </ul>
+            </li>
+            <li>Народный танец
+                <ul>
+                    <li>Педагог: Орлова Татьяна Петровна</li>
+                    <li>Зал: «А» (главный корпус, 3 этаж)</li>
+                    <li>Расписание: четверг 16:00–17:30</li>
+                </ul>
+            </li>
+            <li>Эстрадный танец
+                <ul>
+                    <li>Педагог: Григорьева Людмила Александровна</li>
+                    <li>Зал: «Б» (новый корпус, 1 этаж)</li>
+                    <li>Расписание: четверг 18:00–19:30</li>
+                </ul>
+            </li>
+        </ol>
+
+        <!-- Ошибка вложения -->
+        <!--
+        ОШИБКА (как в лекции п. 3.1):
+        <ol>
+            <li>Направление 1</li>
+            <ul>
+                <li>Педагог</li>
+                <li>Зал</li>
+            </ul>
+            <li>Направление 2</li>
+        </ol>
+        
+        Проблема: вложенный список <ul> находится МЕЖДУ элементами <li>,
+        а не внутри одного из них. Согласно HTML-спефикации, прямой
+        дочерний элемент <ol> — это только <li>. Вложенный список
+        должен быть внутри <li>.
+        -->
+    </section>
+
+    <!-- Конкурс -->
+    <section id="contest">
+        <h2>Протокол результатов конкурса «Осенний вальс»</h2>
+        
+        <h3>Итоги (продолжение рейтинга с 8-го места)</h3>
+        <ol start="8">
+            <li>Зайцева Ксения — 82 балла</li>
+            <li>Лебедева Дарья — 80 баллов</li>
+            <li>Новикова Полина — 78 баллов</li>
+            <li>Макарова Виктория — 76 баллов</li>
+            <li>Тихонова Алина — 74 балла</li>
+        </ol>
+
+        <h3>Обратный отсчёт — лучшие номера</h3>
+        <ol reversed>
+            <li>Ансамбль «Ритм» — 98 баллов</li>
+            <li>Дуэт «Мелодия» — 95 баллов</li>
+            <li>Соло Кравцова М. — 93 балла</li>
+            <li>Ансамбль «Вдохновение» — 91 балл</li>
+            <li>Дуэт «Грация» — 89 баллов</li>
+        </ol>
+
+        <h3>Возрастные категории (буквенная нумерация)</h3>
+        <ol type="A">
+            <li>Младшая группа (7–10 лет)</li>
+            <li>Средняя группа (11–14 лет)</li>
+            <li>Старшая группа (15–17 лет)</li>
+            <li>Взрослая группа (18+)</li>
+        </ol>
+    </section>
+
+    <!-- FAQ -->
+    <section id="questions">
+        <h2>Ответы на частые вопросы</h2>
+        <details>
+            <summary>Нужна ли специальная одежда?</summary>
+            <p>Для классического танца — купальник и трико, для остальных направлений — удобная спортивная одежда и мягкая обувь.</p>
+        </details>
+        <details>
+            <summary>Можно ли прийти на пробное занятие?</summary>
+            <p>Да, первое занятие бесплатное. Необходимо предварительно записаться по телефону или через администратора.</p>
+        </details>
+        <details>
+            <summary>Какие документы нужны для зачисления?</summary>
+            <p>Для зачисления нужно предоставить:
+                <ul>
+                    <li>Заявление от родителей (для несовершеннолетних)</li>
+                    <li>Медицинскую справку формы 086/у</li>
+                    <li>Копию свидетельства о рождении</li>
+                    <li>Две фотографии 3×4</li>
+                </ul>
+            </p>
+        </details>
+    </section>
+
+    <!-- Глоссарий -->
+    <section id="terms">
+        <h2>Танцевальный глоссарий</h2>
+        <dl>
+            <dt>Плие</dt>
+            <dd>Приседание с развёрнутыми наружу ногами — базовое упражнение классического танца.</dd>
+            
+            <dt>Релеван</dt>
+            <dd>Подъём на полупальцы или пальцы из позиции плие.</dd>
+            
+            <dt>Гранд-батман</dt>
+            <dd>Большой бросок ноги — мах с максимальной амплитудой.</dd>
+            
+            <dt>Па-де-де</dt>
+            <dd>Танец в исполнении двух артистов (мужчины и женщины).</dd>
+            <dd>Также название нашей студии.</dd>
+            
+            <dt>Адажио</dt>
+            <dd>Медленная, плавная часть классического дуэта с поддержками.</dd>
+            
+            <dt>Кодa</dt>
+            <dd>Заключительная часть танца или акта, обычно быстрая и яркая.</dd>
+            
+            <dt>Фуэте</dt>
+            <dd>Вращение на одной ноге с хлёстким движением другой — один из сложнейших элементов.</dd>
+            
+            <dt>Аллегро</dt>
+            <dd>Быстрая часть танца, включающая прыжки и вращения.</dd>
+        </dl>
+    </section>
+
+    <!-- Списки с кастомными маркерами -->
+    <section id="markers">
+        <h2>Списки с различными маркерами</h2>
+        
+        <h3>Инвентарь зала (квадратные маркеры)</h3>
+        <ul class="diamond-list">
+            <li>Зеркальная стена</li>
+            <li>Хореографический станок</li>
+            <li>Музыкальный центр</li>
+        </ul>
+
+        <h3>Категории сложности (римские цифры)</h3>
+        <ol class="big-roman">
+            <li>Подготовительный</li>
+            <li>Начальный</li>
+            <li>Средний</li>
+            <li>Продвинутый</li>
+        </ol>
+
+        <h3>Рекомендуемая литература (маркер-картинка)</h3>
+        <!-- Если star.png отсутствует, браузер покажет стандартный маркер disc -->
+        <ul class="star-list">
+            <li>«Азбука хореографии» — Н. И. Тарасов</li>
+            <li>«Основы классического танца» — В. П. Бурmeister</li>
+            <li>«История балета» — А. Я. Ваганова</li>
+        </ul>
+    </section>
+
+    <!-- Историческая справка -->
+    <section id="historical">
+        <h2>Историческая справка: HTML4 и HTML5</h2>
+        
+        <h3>Невалидный вариант (HTML4):</h3>
+        <!--
+        НЕВАЛИДНАЯ ТАБЛИЦА С HTML4-АТРИБУТАМИ:
+        <table border="2" width="80%" cellpadding="8" cellspacing="3">
+            <tr>
+                <td align="right" valign="top">Данные</td>
+            </tr>
+        </table>
+        
+        Список заменённых атрибутов:
+        - border="2" → CSS: border: 2px solid #8B008B
+        - width="80%" → CSS: width: 80%
+        - cellpadding="8" → CSS: padding: 8px
+        - cellspacing="3" → CSS: border-spacing: 3px (или border-collapse: collapse)
+        - align="right" → CSS: text-align: right
+        - valign="top" → CSS: vertical-align: top
+        
+        Браузер понимает эти атрибуты и применяет их, но HTML5-валидатор
+        выдаст ошибку, т.к. спецификация HTML5 исключила презентационные
+        атрибуты. Оформление — только через CSS.
+        
+        border-spacing не действует при border-collapse: collapse,
+        потому что collapse сводит границы ячеек в единую линию,
+        убирая пространство между ними.
+        -->
+        
+        <h3>Корректный вариант (HTML5 + CSS):</h3>
+        <table class="fixed">
+            <tr>
+                <th class="c">Показатель</th>
+                <th class="c">Значение</th>
+            </tr>
+            <tr>
+                <td>Количество учеников</td>
+                <td class="r">64</td>
+            </tr>
+            <tr>
+                <td>Средний возраст</td>
+                <td class="r">12 лет</td>
+            </tr>
+        </table>
+    </section>
+</main>
+
+<footer>
+    <p>&copy; Танцевальная студия «Па-де-де», 2025. Кетова Евгения.</p>
+</footer>
+
+</body>
+</html>
