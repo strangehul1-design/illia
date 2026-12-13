@@ -1,0 +1,400 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <title>Расписание шахматного клуба</title>
+    <style>
+        /* Стили навигации */
+        nav ul {
+            list-style: none;
+            padding: 0;
+        }
+        nav ul li {
+            display: inline;
+            margin-right: 20px;
+        }
+        nav ul li a {
+            text-decoration: none;
+            color: #333;
+            font-weight: bold;
+        }
+
+        /* Стили таблицы расписания */
+        table.schedule {
+            border-collapse: collapse;
+            margin: auto;
+            width: 90%;
+        }
+        table.schedule th, table.schedule td {
+            border: 1px solid #333;
+            padding: 8px 12px;
+        }
+        table.schedule th {
+            text-align: center;
+            background-color: #e0e0e0;
+        }
+        table.schedule td {
+            text-align: left;
+        }
+        table.schedule td.num {
+            text-align: right;
+        }
+        table.schedule caption {
+            font-size: 1.2em;
+            margin-bottom: 10px;
+            font-weight: bold;
+        }
+        /* Чередующиеся строки */
+        .row-even {
+            background-color: #f9f9f9;
+        }
+        .row-odd {
+            background-color: #ffffff;
+        }
+        /* Подвал таблицы */
+        table.schedule tfoot td {
+            text-align: center;
+            font-weight: bold;
+            background-color: #d0d0d0;
+        }
+
+        /* Стили для списков с кастомными маркерами */
+        ul.square-list {
+            list-style-type: square;
+        }
+        ol.roman-list {
+            list-style-type: upper-roman;
+        }
+        ul.image-list {
+            /* Если файла нет, браузер покажет стандартный маркер (disc) */
+            list-style-image: url('marker.png');
+        }
+
+        /* Историческая справка - стили для корректной таблицы */
+        table.modern-table {
+            border-collapse: collapse;
+            margin: 10px auto;
+        }
+        table.modern-table td, table.modern-table th {
+            border: 1px solid #666;
+            padding: 5px 10px;
+        }
+        table.modern-table .center-cell {
+            text-align: center;
+        }
+        table.modern-table .right-cell {
+            text-align: right;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Шахматный клуб «Гамбит»</h1>
+    <nav>
+        <ul>
+            <li><a href="#schedule">Расписание</a></li>
+            <li><a href="#sections">Секции</a></li>
+            <li><a href="#results">Результаты</a></li>
+            <li><a href="#faq">Вопросы</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <!-- Расписание -->
+    <section id="schedule">
+        <h2>Расписание занятий на неделю</h2>
+        <table class="schedule">
+            <caption>Расписание занятий шахматного клуба «Гамбит» — весенний семестр 2025</caption>
+            <thead>
+                <tr>
+                    <th>День</th>
+                    <th>Время</th>
+                    <th colspan="3">Детали занятия</th>
+                    <th>Часов</th>
+                </tr>
+                <tr>
+                    <th></th>
+                    <th></th>
+                    <th>Секция</th>
+                    <th>Руководитель</th>
+                    <th>Зал</th>
+                    <th></th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr class="row-odd">
+                    <td rowspan="2">Понедельник</td>
+                    <td class="num">15:00–17:00</td>
+                    <td>Начинающие</td>
+                    <td>Петров А.С.</td>
+                    <td>Зал 1</td>
+                    <td class="num">2</td>
+                </tr>
+                <tr class="row-odd">
+                    <td class="num">17:30–19:30</td>
+                    <td>Продвинутые</td>
+                    <td>Сидоров В.К.</td>
+                    <td>Зал 2</td>
+                    <td class="num">2</td>
+                </tr>
+                <tr class="row-even">
+                    <td rowspan="2">Среда</td>
+                    <td class="num">15:00–17:00</td>
+                    <td>Дебюты</td>
+                    <td>Козлов М.И.</td>
+                    <td>Зал 1</td>
+                    <td class="num">2</td>
+                </tr>
+                <tr class="row-even">
+                    <td class="num">17:30–19:30</td>
+                    <td>Эндшпили</td>
+                    <td>Козлов М.И.</td>
+                    <td>Зал 1</td>
+                    <td class="num">2</td>
+                </tr>
+                <tr class="row-odd">
+                    <td>Пятница</td>
+                    <td class="num">16:00–18:00</td>
+                    <td>Турнирная практика</td>
+                    <td>Петров А.С.</td>
+                    <td>Зал 3</td>
+                    <td class="num">2</td>
+                </tr>
+                <tr class="row-even">
+                    <td>Суббота</td>
+                    <td class="num">10:00–13:00</td>
+                    <td>Блиц-турнир</td>
+                    <td>Сидоров В.К.</td>
+                    <td>Зал 2</td>
+                    <td class="num">3</td>
+                </tr>
+            </tbody>
+            <tfoot>
+                <tr>
+                    <td colspan="5">Всего часов за неделю</td>
+                    <td class="num">13</td>
+                </tr>
+            </tfoot>
+        </table>
+    </section>
+
+    <!-- Секции клуба -->
+    <section id="sections">
+        <h2>Секции клуба</h2>
+        <ol>
+            <li>Секция начинающих
+                <ul>
+                    <li>Руководитель: Петров Алексей Сергеевич</li>
+                    <li>Зал: №1 (корпус А, этаж 2)</li>
+                    <li>Расписание: понедельник, среда 15:00–17:00</li>
+                </ul>
+            </li>
+            <li>Секция продвинутых
+                <ul>
+                    <li>Руководитель: Сидоров Виктор Константинович</li>
+                    <li>Зал: №2 (корпус Б, этаж 1)</li>
+                    <li>Расписание: понедельник 17:30–19:30, суббота 10:00–13:00</li>
+                </ul>
+            </li>
+            <li>Секция теории дебютов
+                <ul>
+                    <li>Руководитель: Козлов Михаил Игоревич</li>
+                    <li>Зал: №1 (корпус А, этаж 2)</li>
+                    <li>Расписание: среда 15:00–17:00</li>
+                </ul>
+            </li>
+            <li>Секция эндшпилей
+                <ul>
+                    <li>Руководитель: Козлов Михаил Игоревич</li>
+                    <li>Зал: №1 (корпус А, этаж 2)</li>
+                    <li>Расписание: среда 17:30–19:30</li>
+                </ul>
+            </li>
+        </ol>
+
+        <!-- Найди ошибку -->
+        <!-- ОШИБОЧНЫЙ ВАРИАНТ ВЛОЖЕНИЯ (из лекции п. 3.1):
+        <ol>
+            <li>Секция 1</li>
+            <ul>
+                <li>Руководитель</li>
+                <li>Зал</li>
+            </ul>
+            <li>Секция 2</li>
+        </ol>
+        Ошибка: подсписок <ul> расположен МЕЖДУ элементами <li>, а не ВНУТРИ одного из них.
+        По спецификации HTML, <ol> может содержать только <li> как непосредственные дочерние элементы.
+        Вложенный список должен находиться внутри <li>, а не между ними.
+        -->
+    </section>
+
+    <!-- Протокол соревнований -->
+    <section id="results">
+        <h2>Протокол результатов спартакиады</h2>
+        
+        <h3>Результаты (продолжение вчерашнего списка с 6-го места)</h3>
+        <ol start="6">
+            <li>Иванов Сергей — 7,5 очков</li>
+            <li>Смирнова Ольга — 7 очков</li>
+            <li>Кузнецов Дмитрий — 6,5 очков</li>
+            <li>Попова Анна — 6 очков</li>
+            <li>Васильев Андрей — 5,5 очков</li>
+        </ol>
+
+        <h3>Обратный отсчёт (топ-5)</h3>
+        <ol reversed>
+            <li>Николаев Павел — 10 очков</li>
+            <li>Федорова Мария — 9,5 очков</li>
+            <li>Морозов Игорь — 9 очков</li>
+            <li>Волкова Екатерина — 8,5 очков</li>
+            <li>Соколов Роман — 8 очков</li>
+        </ol>
+
+        <h3>Классификация по разрядам (римские цифры)</h3>
+        <ol type="I">
+            <li>Мастер спорта</li>
+            <li>Кандидат в мастера</li>
+            <li>Первый разряд</li>
+            <li>Второй разряд</li>
+            <li>Третий разряд</li>
+        </ol>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq">
+        <h2>Ответы на частые вопросы</h2>
+        <details>
+            <summary>Нужно ли приносить свои шахматы?</summary>
+            <p>Нет, клуб предоставляет все необходимые комплекты. Однако вы можете принести свои, если привыкли к определённым фигурам.</p>
+        </details>
+        <details>
+            <summary>Какой возраст принимается в клуб?</summary>
+            <p>Мы принимаем участников от 10 лет. Для детей младшего возраста предусмотрена подготовительная группа.</p>
+        </details>
+        <details>
+            <summary>Какие документы нужны для записи?</summary>
+            <p>Для записи необходимо предоставить:
+                <ul>
+                    <li>Заявление на имя директора клуба</li>
+                    <li>Медицинскую справку</li>
+                    <li>Фотографию 3×4</li>
+                </ul>
+            </p>
+        </details>
+    </section>
+
+    <!-- Глоссарий -->
+    <section id="glossary">
+        <h2>Мини-глоссарий</h2>
+        <dl>
+            <dt>Дебют</dt>
+            <dd>Начальная стадия партии, в которой стороны развивают фигуры и борются за центр.</dd>
+            
+            <dt>Миттельшпиль</dt>
+            <dd>Средняя стадия партии — основная борьба, тактические и стратегические операции.</dd>
+            
+            <dt>Эндшпиль</dt>
+            <dd>Заключительная стадия партии с малым количеством фигур на доске.</dd>
+            
+            <dt>Гамбит</dt>
+            <dd>Дебют, в котором одна сторона жертвует материал ради получения позиционных преимуществ.</dd>
+            <dd>Также название нашего клуба.</dd>
+            
+            <dt>Цугцванг</dt>
+            <dd>Положение, в котором любой ход ухудшает позицию игрока, которому ходить.</dd>
+            
+            <dt>Цугцванг</dt>
+            <dd>Ситуация, когда отсутствие ходов лучше, чем любой из возможных ходов.</dd>
+            
+            <dt>Фианкетто</dt>
+            <dd>Развитие слона на большую диагональ (b2/g2 для белых, b7/g7 для чёрных).</dd>
+            
+            <dt>Рокировка</dt>
+            <dd>Единственный ход в шахматах, в котором участвуют одновременно две фигуры — король и ладья.</dd>
+        </dl>
+    </section>
+
+    <!-- Списки с кастомными маркерами -->
+    <section id="markers">
+        <h2>Списки с различными маркерами</h2>
+        
+        <h3>Необходимое оборудование (квадратные маркеры)</h3>
+        <ul class="square-list">
+            <li>Шахматные часы</li>
+            <li>Бланки для записи партий</li>
+            <li>Демонстрационная доска</li>
+        </ul>
+
+        <h3>Уровни подготовки (римские цифры)</h3>
+        <ol class="roman-list">
+            <li>Новичок</li>
+            <li>Любитель</li>
+            <li>Разрядник</li>
+            <li>Мастер</li>
+        </ol>
+
+        <h3>Дополнительные материалы (маркер-картинка)</h3>
+        <!-- Если файла marker.png нет, браузер отобразит стандартный маркер (disc) вместо картинки -->
+        <ul class="image-list">
+            <li>Учебник «Шахматный учебник»</li>
+            <li>Сборник партий Капабланки</li>
+            <li>Журнал «Шахматное обозрение»</li>
+        </ul>
+    </section>
+
+    <!-- Историческая справка: HTML4 vs HTML5 -->
+    <section id="historical">
+        <h2>Историческая справка: от HTML4 к HTML5</h2>
+        
+        <h3>Невалидный вариант (HTML4-атрибуты):</h3>
+        <!--
+        ТАБЛИЦА С HTML4-АТРИБУТАМИ (НЕВАЛИДНА В HTML5):
+        <table border="1" width="100%" cellpadding="5">
+            <tr>
+                <td align="center" valign="middle">Заголовок</td>
+            </tr>
+        </table>
+        
+        Атрибуты, которые пришлось заменить:
+        - border="1" → CSS: border: 1px solid #333
+        - width="100%" → CSS: width: 100%
+        - cellpadding="5" → CSS: padding: 5px
+        - align="center" → CSS: text-align: center
+        - valign="middle" → CSS: vertical-align: middle
+        
+        Эти атрибуты валидны для браузера (он их понимает и применяет), 
+        но невалидны для HTML5, потому что спецификация HTML5 удалила 
+        презентационные атрибуты из стандарта. Оформление должно 
+        выполняться через CSS.
+        
+        При использовании border-collapse: collapse атрибут border-spacing 
+        не действует, потому что border-collapse убирает промежутки 
+        между ячейками, сводя границы в одну.
+        -->
+        
+        <h3>Корректный вариант (HTML5 + CSS):</h3>
+        <table class="modern-table">
+            <tr>
+                <th class="center-cell">Параметр</th>
+                <th class="center-cell">Значение</th>
+            </tr>
+            <tr>
+                <td>Количество участников</td>
+                <td class="right-cell">48</td>
+            </tr>
+            <tr>
+                <td>Средний рейтинг</td>
+                <td class="right-cell">1650</td>
+            </tr>
+        </table>
+    </section>
+</main>
+
+<footer>
+    <p>&copy; Шахматный клуб «Гамбит», 2025. Токушев Илья.</p>
+</footer>
+
+</body>
+</html>
